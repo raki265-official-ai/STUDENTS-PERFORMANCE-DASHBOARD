@@ -63,7 +63,7 @@ The dashboard enables educators and academic administrators to monitor student p
 
 <div align="center">
 
-<img src="./assets/STUDENTS_PERFORMANCE.png" alt="Student Performance Dashboard" width="100%">
+<img src="./ASSETS/STUDENTS_PERFORMANCE.png" alt="Student Performance Dashboard" width="100%">
 
 </div>
 
@@ -90,7 +90,7 @@ The main dashboard provides a comprehensive overview of academic performance, at
 
 <div align="center">
 
-<img src="./assets/INDIVIDUAL%20STUDIO.png" alt="Individual Student Profile" width="100%">
+<img src="./ASSETS/INDIVIDUAL%20STUDIO.png" alt="Individual Student Profile" width="100%">
 
 </div>
 
