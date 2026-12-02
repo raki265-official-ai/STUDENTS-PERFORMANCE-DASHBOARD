@@ -63,7 +63,7 @@ The dashboard enables educators and academic administrators to monitor student p
 
 <div align="center">
 
-<img src="./ASSETS/STUDENTS_PERFORMANCE.png" alt="Student Performance Dashboard" width="100%">
+<img src="./ASSETS/STUDENTS PERFORMANCE.png" alt="Student Performance Dashboard" width="100%">
 
 </div>
 
