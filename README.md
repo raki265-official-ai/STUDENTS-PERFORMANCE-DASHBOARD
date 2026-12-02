@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🎓 STUDENT PERFORMANCE DASHBOARD
+# 🎓 STUDENT PERFORMANCE DASHBOARD 
 
 ### Academic & Behavioral Insights | End-to-End Power BI Project
 
