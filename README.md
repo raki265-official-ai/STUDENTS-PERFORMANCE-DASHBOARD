@@ -30,6 +30,17 @@ The dashboard enables educators and academic administrators to monitor student p
 
 ---
 
+
+## 🎥 Project Presentation Video
+
+Watch the complete Student Performance Dashboard presentation on YouTube.
+
+[![Project Presentation](https://img.youtube.com/vi/vcti9rBUjSc/0.jpg)](https://youtu.be/vcti9rBUjSc)
+
+[▶️ Watch Full Presentation on YouTube](https://youtu.be/vcti9rBUjSc)
+
+---
+
 ## 📊 Key Performance Indicators
 
 <div align="center">
